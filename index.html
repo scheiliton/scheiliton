@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scheiliton dos Santos | Desenvolvedor Web</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body { 
+            font-family: Arial, sans-serif; 
+            background: linear-gradient(135deg, #000000 0%, #0a0a0a 50%, #00ff88 100%); 
+            color: #ffffff; 
+            line-height: 1.6; 
+            min-height: 100vh;
+        }
+
+        /* HEADER */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(18, 18, 18, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 1rem 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(0, 255, 136, 0.3);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 300;
+            background: linear-gradient(45deg, #ffffff, #00ff88);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1.1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            transition: 0.3s;
+            opacity: 0.85;
+        }
+
+        .nav-links a:hover {
+            color: #00ff88;
+            background: rgba(0, 255, 136, 0.1);
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+            opacity: 1;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 140px 20px 80px;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            flex-wrap: wrap;
+        }
+
+        .foto-container {
+            flex: 0 0 250px;
+            text-align: center;
+        }
+
+        .foto-perfil {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 3px solid #00ff88;
+            box-shadow: 0 0 30px rgba(0, 255, 136, 0.5);
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .foto-perfil:hover {
+            transform: scale(1.05);
+        }
+
+        .texto {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .nome {
+            font-size: 4rem;
+            font-weight: 300;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #ffffff, #00ff88);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .cargo {
+            font-size: 1.8rem;
+            color: #00ff88;
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .bio {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            line-height: 1.8;
+            max-width: 520px;
+        }
+
+        /* RESPONSIVO */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 2rem;
+            }
+
+            .foto-perfil {
+                width: 200px;
+                height: 200px;
+            }
+
+            .nome {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">Scheiliton.dev</div>
+
+        <ul class="nav-links">
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+            <li><a href="https://github.com" target="_blank">GitHub</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+
+        <div class="foto-container">
+            <img src="sua-foto.jpg" alt="Scheiliton dos Santos" class="foto-perfil">
+        </div>
+
+        <div class="texto">
+            <!-- ✅ LINHAS CORRIGIDAS -->
+            <h1 class="nome">Scheiliton dos Santos</h1>
+            <p class="cargo">Desenvolvedor Web Júnior</p>
+
+            <p class="bio">
+                Estudante e entusiasta de desenvolvimento web, com foco em HTML, CSS e Python.
+                Busco criar soluções simples, funcionais e responsivas, sempre evoluindo
+                tecnicamente e aplicando boas práticas de programação.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
